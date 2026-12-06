@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Learning Resource Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="branding">
+      <h1>StudyVault</h1>
+      <p>Student Learning &amp; Academic Platform</p>
+    </div>
+    
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#modules">Modules</a></li>
+        <li><a href="#multimedia">Multimedia</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTAINER (CSS GRID) -->
+  <div class="container">
+    
+    <!-- MAIN CONTENT AREA -->
+    <main>
+      
+      <!-- Section: Hero / About -->
+      <section id="about" class="hero">
+        <h2>Welcome to Your Academic Hub</h2>
+        <p>Access curated lecture notes, interactive media tutorials, code repositories, and reference guides designed to support your computing coursework.</p>
+      </section>
+
+      <!-- Section: Resource Cards -->
+      <section id="resources">
+        <h2>Featured Resources</h2>
+        <div class="resource-grid">
+          
+          <article class="card">
+            <img src="web dev.jpg" />
+            <h3>Frontend Web Dev</h3>
+            <p>Master modern web layout engines using semantic HTML5, Flexbox, and CSS Grid.</p>
+            <a href="#" class="btn">Access Guide</a>
+          </article>
+
+          <article class="card">
+            <img src="datastructure.jpg" />
+            <h3>Data Structures</h3>
+            <p>Deep dive into arrays, linked lists, and algorithms with step-by-step examples.</p>
+            <a href="#" class="btn">View Notes</a>
+          </article>
+
+          <article class="card">
+            <img src="database.jpg" />
+            <h3>Database Systems</h3>
+            <p>Understand relational data modeling, normalization, and essential SQL queries.</p>
+            <a href="#" class="btn">Download SQL Cheatsheet</a>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Section: Course Modules -->
+      <section id="modules">
+        <h2>Active Modules</h2>
+        <ul class="module-list">
+          <li>
+            <span><strong>CS4001:</strong> Web Design &amp; Development</span>
+          </li>
+          <li>
+            <span><strong>CS4002:</strong> Software Engineering</span>
+          </li>
+          <li>
+            <span><strong>CS4003:</strong> Computer Networking</span>
+          </li>
+          <li>
+            <span><strong>CS4004:</strong> Information Technology</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Section: Multimedia -->
+      <section id="multimedia">
+        <h2>Multimedia Learning Materials</h2>
+        <div class="multimedia-container">
+
+          <!-- Figure and Figcaption -->
+          <figure>
+            <img src="images.jpeg" alt="Client server architecture diagram" />
+            <figcaption>Figure 1: High-level overview of web client-server communication.</figcaption>
+          </figure>
+
+          <!-- HTML5 Video -->
+          <div class="media-block">
+            <h3>Video Tutorial: Mastering Flexbox</h3>
+            <video width="320px" height="150px" controls>
+              <source src="vdo.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </div>
+
+          <!-- HTML5 Audio -->
+          <div class="media-block">
+            <h3>Audio Briefing: Responsive Design Concepts</h3>
+            <audio controls>
+              <source src="audio.mp3" type="audio/mpeg" />
+              Your browser does not support the audio element.
+            </audio>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <section>
+      <div class="widget">
+        <h3>Quick Links</h3>
+        <ul class="announcements-list">
+          <li><a href="https://heraldcollege.edu.np">Herald Portal</a></li>
+          <li><a href="https://archive.org">Internet Archive</a></li>
+          <li><a href="https://www.manageengine.com">Helpdesk Support</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>StudyVault</h4>
+        <p>A responsive academic platform created for the students.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#resources">Resources</a></li>
+          <li><a href="#modules">Modules</a></li>
+        </ul>
+      </div>
+      <div class="footer-col" id="contact">
+        <h4>Contact</h4>
+        <p>Email: student@heraldcollege.edu.np</p>
+        <p>Herald College Kathmandu</p>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>&copy; 2026 Student Learning Resource Platform</p>
+    </div>
+  </footer>
+
+</body>
+</html>
