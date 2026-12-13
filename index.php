@@ -1,4 +1,5 @@
 <?php
+  require_once 'functions.php';
   $resources = [
     [
       "title" => "Frotend Web Dev",
@@ -59,22 +60,9 @@
 
     ]
   ];
-  $beginnerCourses = array_filter(
-  $resources,
-  fn($course) => $course["level"] === "Beginner"
-);
-
-  $courseSummaries = array_map(
-  fn($course) => $course["title"] . " (" . $course["length"] . ")",
-  $resources
-);
-
-  $totalWeeks = array_reduce(
-  $resources,
-  fn($total, $course) => $total + (int) $course["length"],
-  0
-);
-
+$beginnerCourses = getCoursesByLevel($resources, "Beginner");
+$courseSummaries = getCourseSummaries($resources);
+$totalWeeks = getTotalWeeks($resources);
 
 ?>
 <!DOCTYPE html>

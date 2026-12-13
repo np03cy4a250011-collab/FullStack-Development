@@ -21,7 +21,7 @@ function getCourseSummaries($courses) {
     return array_map(
         function($course) {
             return $course["title"] . " (" .
-                formatDuration((int) $course["duration"]) . ")";
+                formatDuration((int) $course["length"]) . ")";
         },
         $courses
     );
@@ -31,7 +31,7 @@ function getTotalWeeks($courses) {
     return array_reduce(
         $courses,
         function($total, $course) {
-            return $total + (int) $course["duration"];
+            return $total + (int) $course["length"];
         },
         0
     );
