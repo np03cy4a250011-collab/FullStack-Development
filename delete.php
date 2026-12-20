@@ -1,4 +1,5 @@
 <?php
+require 'auth_check.php'; 
 require __DIR__ . '/connect.php';
 
 $id = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT);

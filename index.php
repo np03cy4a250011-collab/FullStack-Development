@@ -122,6 +122,9 @@ $totalWeeks = $stmt->fetch()['total_weeks'] ?? 0;
         <li><a href="#modules">Modules</a></li>
         <li><a href="#multimedia">Multimedia</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li><a href="register.php">Register</a></li>
+        <li><a href="login.php">Login</a></li>
+        <li><a href="logout.php">Logout</a></li>
       </ul>
     </nav>
   </header>
