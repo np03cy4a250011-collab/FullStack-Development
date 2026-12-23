@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgrey;
+    margin: 30px;
+    color: black;
+}
+
+h1 {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.book-card {
+    background-color: white;
+    border: 1px solid #blue;
+    padding: 15px;
+    width: 280px;
+    border-radius: 5px;
+}
+
+a {
+    color: #0563c1;
+    margin-right: 10px;
+}
